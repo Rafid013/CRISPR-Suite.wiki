@@ -28,6 +28,6 @@ No parameters are required.
             }
         ]
 
-Here _pk_ is the model id of each model, _model_type_ can be 1, 2 or 3 (1 = CRISPRpred, 2 = CRISPRpred++, 3 = CRISPRpred(SEQ)), _used_for_prediction_count_ denotes how many times this model has been used for prediction and _recent_running_time_ holds the time it was last used for prediction.
+Here _pk_ is the model id of each model, _model_type_ can be 1, 2 or 3 (1 = CRISPRpred, 2 = CRISPRpred++, 3 = CRISPRpred(SEQ)), _used_for_prediction_count_ denotes how many times this model has been used for prediction and _recent_running_time_ holds the time it was last used for prediction
 
 * 401: The token is invalid (user is not logged in or signed up)
