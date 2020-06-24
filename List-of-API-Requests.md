@@ -10,7 +10,7 @@
     * [POST: prediction_models/api/compare/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Compare-Results-of-Prediction-Models-(POST))
 * Download Latest Comparison Result: [GET: prediction_models/api/compare_results/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Download-Latest-Comparison-Result)
 * Predict Using a Model: [POST: prediction_models/api/<model_id>/predict/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Prediction)
-* Download Latest Predictions: [GET: prediction_models/api/<model_id>/download/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Download-Latest-Predictions)
+* Download Latest Prediction: [GET: prediction_models/api/<model_id>/download/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Download-Latest-Predictions)
 * Download Results of Latest Prediction (ROC Curve, PR Curve, Accuracy, F1 Score, MCC Score etc.):
   
   GET: prediction_models/api/<model_id>/results/
