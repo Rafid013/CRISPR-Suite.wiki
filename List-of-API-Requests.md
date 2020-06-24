@@ -5,8 +5,9 @@
 * Prediction Models List: GET: prediction_models/api/
 * Public Models List: GET: prediction_models/api/public_models/
 * Create Prediction Model: POST: prediction_models/api/create_model/
-* Compare Results of Prediction Models: * GET: prediction_models/api/compare/
-                                        * POST: prediction_models/api/compare/
+* Compare Results of Prediction Models: 
+    * GET: prediction_models/api/compare/                                     
+    * POST: prediction_models/api/compare/
 * Download Latest Comparison Result: GET: prediction_models/api/compare_results/
 * Predict Using a Model: POST: prediction_models/api/<model_id>/predict/
 * Download Latest Predictions: GET: prediction_models/api/<model_id>/download/
