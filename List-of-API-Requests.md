@@ -13,5 +13,5 @@
 * Download Latest Prediction: [GET: prediction_models/api/<model_id>/download/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Download-Latest-Prediction)
 * Download Results of Latest Prediction (ROC Curve, PR Curve, Accuracy, F1 Score, MCC Score etc.):
   
-  GET: prediction_models/api/<model_id>/results/
+  [GET: prediction_models/api/<model_id>/results/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Download-Results-of-Latest-Prediction)
 * Delete Prediction Model: prediction_models/api/<model_id>/delete/
