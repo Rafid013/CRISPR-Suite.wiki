@@ -8,7 +8,7 @@ Allows the user to sign up.
 * password: Password that will be used by the user
 
 **_Status Codes:_**
-* 201: Sign up successful, an activation mail will be sent to the user
+* 201: Sign up successful, an account verification mail will be sent to the user
 * 403: Invalid username or email or insufficient parameters supplied
 
 
