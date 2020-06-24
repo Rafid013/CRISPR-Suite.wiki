@@ -1,7 +1,7 @@
 **API Documentation**
 * Sign Up: [POST: /user/api/signup/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Sign-Up)
 * Log In: [POST: /user/api/login/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Log-In)
-* Log Out: POST: /user/api/logout/
+* Log Out: [POST: /user/api/logout/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Log-Out)
 * Prediction Models List: GET: prediction_models/api/
 * Public Models List: GET: prediction_models/api/public_models/
 * Create Prediction Model: POST: prediction_models/api/create_model/
