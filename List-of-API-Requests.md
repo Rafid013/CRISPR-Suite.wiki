@@ -3,7 +3,7 @@
 * Log In: [POST: /user/api/login/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Log-In)
 * Log Out: [POST: /user/api/logout/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Log-Out)
 * Prediction Models List: [GET: prediction_models/api/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Prediction-Models-List)
-* Public Models List: GET: prediction_models/api/public_models/
+* Public Models List: [GET: prediction_models/api/public_models/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Public-Models-List)
 * Create Prediction Model: POST: prediction_models/api/create_model/
 * Compare Results of Prediction Models: 
     * GET: prediction_models/api/compare/                                     
