@@ -11,5 +11,7 @@
 * Download Latest Comparison Result: GET: prediction_models/api/compare_results/
 * Predict Using a Model: POST: prediction_models/api/<model_id>/predict/
 * Download Latest Predictions: GET: prediction_models/api/<model_id>/download/
-* Download Results of Latest Prediction (ROC Curve, PR Curve, Accuracy, F1 Score, MCC Score etc.): GET: prediction_models/api/<model_id>/results/
+* Download Results of Latest Prediction (ROC Curve, PR Curve, Accuracy, F1 Score, MCC Score etc.):
+  
+  GET: prediction_models/api/<model_id>/results/
 * Delete Prediction Model: prediction_models/api/<model_id>/delete/
