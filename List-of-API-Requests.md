@@ -6,7 +6,7 @@
 * Public Models List: [GET: prediction_models/api/public_models/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Public-Models-List)
 * Create Prediction Model: [POST: prediction_models/api/create_model/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Create-Prediction-Model)
 * Compare Results of Prediction Models: 
-    * GET: prediction_models/api/compare/                                     
+    * [GET: prediction_models/api/compare/](https://github.com/Rafid013/CRISPR-Suite/wiki/API-Compare-Results-of-Prediction-Models-(GET))                                    
     * POST: prediction_models/api/compare/
 * Download Latest Comparison Result: GET: prediction_models/api/compare_results/
 * Predict Using a Model: POST: prediction_models/api/<model_id>/predict/
