@@ -6,4 +6,5 @@
 * After supplying the input data, click the 'Predict' button.
 * An email will be sent to notify you when the prediction finishes (Guest users will not be notified).
 * Click 'Download' for the corresponding model to download the predicted values.
-* You can also see some 'Generated Graphs' if your input data already contains the ground truth values. 
+* You can also see some 'Generated Graphs' if your input data already contains the ground truth values.
+* Only the latest prediction will be available. 
