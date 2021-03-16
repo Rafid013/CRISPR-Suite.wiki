@@ -3,3 +3,4 @@
 * Follow the instructions [here](https://github.com/Rafid013/CRISPR-Suite/wiki/File-Upload-Instructions) to upload a data file.
 * An email will be sent to notify you when the comparison finishes.
 * The results will be available in the 'Comparison Results' tab.
+* Only the latest comparison will be available.
